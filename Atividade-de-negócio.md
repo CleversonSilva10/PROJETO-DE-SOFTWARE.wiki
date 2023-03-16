@@ -10,3 +10,8 @@
 •	Software - O software é responsável por gerenciar as solicitações requeridas pelos clientes para enviar seus modelos de impressão e gerenciar suas assinaturas mensais.
 
 •	Cliente: seria enviar seus modelos 3D para impressão, escolher os materiais e opções de impressão que deseja, gerenciar suas assinaturas mensais e acompanhar o status de seus pedidos por meio da aplicação (software) oferecida pela empresa. Além disso, o usuário pode fornecer feedback à empresa sobre a qualidade dos serviços de impressão e solicitar suporte técnico e atendimento ao cliente, se necessário.
+
+## Diagrama do modelo do negócio:
+
+>![AWS Architecture Diagram (4)](https://user-images.githubusercontent.com/94580080/225772758-89fadb6b-4237-4daa-a5f4-62feebfb50ba.png)
+
