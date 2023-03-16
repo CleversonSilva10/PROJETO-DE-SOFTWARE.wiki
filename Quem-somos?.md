@@ -10,7 +10,7 @@ Dentre os problemas em se manter impressoras 3D estão:
 
 > •	Manutenção de impressoras 3D: Manter uma impressora 3D em funcionamento pode ser difícil e caro, exigindo manutenção frequente e substituição de peças. Com uma empresa que oferece serviços de impressão 3D, os clientes não precisam se preocupar com a manutenção da impressora 3D, pois a empresa é responsável por manter suas próprias impressoras 3D em bom funcionamento.
 
-Com isso, nós criamos uma empresa focada em prestar serviços de impressão 3D para clientes nos baseando em unico tipo de serviço: Planos mensais.
+Com isso, nós criamos uma empresa focada em prestar serviços de impressão 3D para clientes nos baseando em único tipo de serviço: Planos mensais.
 
 Assim, nasceu a Print3D Brasil. Com foco em arquitetos, artistas plásticos, designers de todos os tipos e qualquer pessoa que deseja criar modelos 3D. De uma forma simples. Conosco você não precisa entender sobre impressões 3D num geral, somente o suficiente em design para nos enviar seus projetos.
 
