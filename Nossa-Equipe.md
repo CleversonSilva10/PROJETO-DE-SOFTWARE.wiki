@@ -4,7 +4,7 @@
 Universitário da Universidade Presbiteriana Mackenzie, cursando Ciência da Computação e está no 4º semestre. Tem grande interesse em tecnologia e está se especializando em linguagens de programação como Python e C.
 
 ***
-### Gustavo Texeira de Santos - 32197020
+### Gustavo Teixeira dos Santos - 32197020
 
 Universitário da Universidade Presbiteriana Mackenzie, cursando Ciência da Computação e trabalhando como estagiário no Banco Itaú. Está no 4º semestre do curso e sempre gostou de tecnologia e decidiu seguir essa área para aprender mais sobre a ciência por trás dos computadores e sistemas.
 
