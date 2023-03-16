@@ -13,5 +13,6 @@
 
 ## Diagrama do modelo do negócio:
 
-![AWS Architecture Diagram (4)](https://user-images.githubusercontent.com/94580080/225772758-89fadb6b-4237-4daa-a5f4-62feebfb50ba.png)
+![AWS Architecture Diagram (5)](https://user-images.githubusercontent.com/94580080/225776110-4f051f1c-6a6f-478c-8348-e2bb3ad4c882.png)
+
 
