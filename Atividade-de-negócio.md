@@ -28,13 +28,10 @@
 > •	Opções de pagamento: O software deve permitir que os usuários façam pagamentos online, usando cartão de crédito, transferência bancária ou outras opções de pagamento eletrônico.
 
 > •	Status de pedido: O software deve fornecer aos usuários informações sobre o status do seu pedido, como a data de entrega prevista e atualizações de rastreamento.
+
 > •	Comunicação com o cliente: O software deve permitir que os usuários se comuniquem diretamente com a equipe de atendimento ao cliente, caso tenham dúvidas ou necessitem de assistência adicional.
 
-> •	Sistema de arquivamento: O software deve ter um sistema de arquivamento que permita que os usuários armazenem e gerenciem seus modelos 3D enviados, histórico de pedidos e recibos.
-
-> •	Suporte a vários formatos de arquivo: O software deve suportar vários formatos de arquivo 3D para permitir que os usuários enviem modelos de diferentes softwares de modelagem 3D.
-
-
+> •	Sistema de arquivamento: O software deve ter um sistema de arquivamento que permita que os usuários armazenem e gerenciem seus modelos 3D enviados, histórico de pedidos.
 
 ## 4.4 Informações de entrada e saída de cada atividade de negócio
 
