@@ -15,7 +15,28 @@
 
 ![AWS Architecture Diagram (5)](https://user-images.githubusercontent.com/94580080/225776110-4f051f1c-6a6f-478c-8348-e2bb3ad4c882.png)
 
-## 4.3 Informações de entrada e saída de cada atividade de negócio
+## 4.3 Levantamento de requisitos do software
+
+> •	Registro de usuário: O software deve permitir que os usuários se cadastrem e criem uma conta para enviar seus pedidos.
+
+> •	Gerenciamento de pedidos: O software deve ter uma interface fácil de usar para gerenciar pedidos de impressão 3D, onde os usuários possam enviar seus arquivos de modelo 3D, escolher materiais e definir opções de impressão, como resolução e tamanho.
+
+> •	Visualização de modelo 3D: O software deve permitir que os usuários visualizem seus modelos 3D antes de enviá-los para impressão, permitindo-lhes verificar erros e fazer ajustes necessários antes da impressão.
+
+> •	Calculadora de custos: O software deve incluir uma calculadora de custos que permita aos usuários estimar o preço de seus pedidos com base no material, tamanho e opções de impressão selecionados.
+
+> •	Opções de pagamento: O software deve permitir que os usuários façam pagamentos online, usando cartão de crédito, transferência bancária ou outras opções de pagamento eletrônico.
+
+> •	Status de pedido: O software deve fornecer aos usuários informações sobre o status do seu pedido, como a data de entrega prevista e atualizações de rastreamento.
+> •	Comunicação com o cliente: O software deve permitir que os usuários se comuniquem diretamente com a equipe de atendimento ao cliente, caso tenham dúvidas ou necessitem de assistência adicional.
+
+> •	Sistema de arquivamento: O software deve ter um sistema de arquivamento que permita que os usuários armazenem e gerenciem seus modelos 3D enviados, histórico de pedidos e recibos.
+
+> •	Suporte a vários formatos de arquivo: O software deve suportar vários formatos de arquivo 3D para permitir que os usuários enviem modelos de diferentes softwares de modelagem 3D.
+
+
+
+## 4.4 Informações de entrada e saída de cada atividade de negócio
 
 Receber pedidos de impressão 3D
 > •	Entrada: informações do cliente, como nome, endereço de e-mail, modelo 3D para impressão, material de escolha e opções de impressão.
