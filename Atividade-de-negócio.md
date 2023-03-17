@@ -1,5 +1,5 @@
 
-## Lista de atividades de negócio em que cada elemento participa
+## 4.1 Lista de atividades de negócio em que cada elemento participa
 
 •	Especialista em Impressão 3D - O especialista em impressão 3D é responsável por operar as impressoras 3D, manter a qualidade da impressão e selecionar os melhores materiais para as diferentes impressões. Ele também é responsável por realizar a manutenção e reparos nas impressoras, garantindo que estejam sempre em boas condições.
 
@@ -11,11 +11,11 @@
 
 •	Cliente: seria enviar seus modelos 3D para impressão, escolher os materiais e opções de impressão que deseja, gerenciar suas assinaturas mensais e acompanhar o status de seus pedidos por meio da aplicação (software) oferecida pela empresa. Além disso, o usuário pode fornecer feedback à empresa sobre a qualidade dos serviços de impressão e solicitar suporte técnico e atendimento ao cliente, se necessário.
 
-## Diagrama do modelo do negócio:
+## 4.2 Diagrama do modelo do negócio:
 
 ![AWS Architecture Diagram (5)](https://user-images.githubusercontent.com/94580080/225776110-4f051f1c-6a6f-478c-8348-e2bb3ad4c882.png)
 
-## Informações de entrada e saída de cada atividade de negócio
+## 4.3 Informações de entrada e saída de cada atividade de negócio
 
 Receber pedidos de impressão 3D
 > •	Entrada: informações do cliente, como nome, endereço de e-mail, modelo 3D para impressão, material de escolha e opções de impressão.
