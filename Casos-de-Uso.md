@@ -24,10 +24,8 @@
 	* Rastrear Pedido
 * Especialista de Suporte ao Cliente
 	* Analisar e Concluir o Ticket de Suporte
-	* Entrar em contato com o Cliente
 * Designer 3D
 	* Analisar as propriedades do projeto solicitado pelo cliente
-	* Entrar em contato com o Cliente
 
 ***
 ## 5.3 Dicionário dos Dados
@@ -51,4 +49,11 @@ No Dicionário de Dados abaixo, temos uma descrição resumida dos Atores e de s
 | Cancelar Plano | Usuário | O Usuário poderá cancelar o seu Plano de Assinatura |
 | Adicionar Pedido | Usuário | O Usuário poderá Adicionar um novo Pedido de impressão. Em um único pedido podem ser anexados mais de um projeto|
 | Remover Itens do Pedido | Usuário | O usuário poderá remover um ou mais itens do Pedido |
-| Cancelar Pedido | Usuário | O Usuário podera cancelar o Pedido por completo |
+| Cancelar Pedido | Usuário | O Usuário poderá cancelar o Pedido por completo |
+| Visualizar Pedido | Usuário | O Usuário poderá Visualizar seu(s) Pedido(s) |
+| Cadastrar Ticket de Solicitação de Suporte | Usuário | O Usuário poderá cadastrar um ticket solicitando Suporte Técnico |
+| Editar Ticket de Solicitação de Suporte | Usuário | O Usuário poderá editar o(s) seu(s) ticket(s) de solicitação de Suporte Técnico |
+| Visualizar Ticket | Usuário | O Usuário poderá Visualizar seus(s) ticket(s) de solicitação de Suporte Técnicl |
+| Rastrear Pedido | Usuário | O Usuário poderá Rastrar seu(s) Pedido(s) |
+| Analisar e Concluir Ticket de Suporte | Especialista de Suporte ao Cliente | O Especialista de Suporte ao Cliente pode Análisar/Concluir Tickets abertos|
+| Analisar as propriedades do projeto solicitado pelo cliente | Designer 3D | O Designer 3D pode analisar o pedido solicitado, verificando dimensões e qualidade do projeto. Caso haja algum problema, o Designer pode entrar em contato com o cliente para sugerir melhorias para otimizar o projeto
