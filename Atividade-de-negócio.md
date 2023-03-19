@@ -13,7 +13,8 @@
 
 ## 4.2 Diagrama do modelo do negócio:
 
-![AWS Architecture Diagram (5)](https://user-images.githubusercontent.com/94580080/225776110-4f051f1c-6a6f-478c-8348-e2bb3ad4c882.png)
+![AWS Architecture Diagram](https://user-images.githubusercontent.com/94580080/226213120-6a397969-7500-43c2-82a5-36ce0ff6bbfa.png)
+
 
 ## 4.3 Levantamento de requisitos do software
 
