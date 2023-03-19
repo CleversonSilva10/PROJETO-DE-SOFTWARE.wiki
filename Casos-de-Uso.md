@@ -59,4 +59,4 @@ No Dicionário de Dados abaixo, temos uma descrição resumida dos Atores e de s
 | Analisar as propriedades do projeto solicitado pelo cliente | Designer 3D | O Designer 3D pode analisar o pedido solicitado, verificando dimensões e qualidade do projeto. Caso haja algum problema, o Designer pode entrar em contato com o cliente para sugerir melhorias para otimizar o projeto
 ***
 ## 5.4 Diagrama de Caso de Uso
-![Diagrama de Casos de Uso](https://github.com/CleversonSilva10/PROJETO-DE-SOFTWARE/issues/2#issuecomment-1475416472)
+![Diagrama de Casos de Uso]((https://user-images.githubusercontent.com/73202148/226213152-b66c1efa-0e53-4edf-89e1-44cef506cb13.png))
