@@ -60,5 +60,4 @@ No Dicionário de Dados abaixo, temos uma descrição resumida dos Atores e de s
 ***
 ## 5.4 Diagrama de Caso de Uso
 Clique na imagem para vê-la em tamanho grande
-
-![diagrama_de_caso_de_uso](https://user-images.githubusercontent.com/73202148/226213826-6503104b-a2e2-40cf-bfb9-2a14f2d4c3f1.png)
+![Diagrama de Casos de Uso](https://github.com/CleversonSilva10/PROJETO-DE-SOFTWARE/blob/main/diagrama_de_caso_de_uso.svg)
