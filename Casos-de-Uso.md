@@ -6,9 +6,9 @@
 ## 5.2 Processos dos Atores
 * Usuário
 	* Realizar Cadastro
-	* Editar Cadastro Existente
-	* Remover Usuário
-	* Logar no Sistema
+	* Editar Cadastro
+	* Remover Cadastro
+	* Login
 	* Visualizar Plano de Assinatura
 	* Assinar um novo plano
 	* Alterar Plano
@@ -16,6 +16,7 @@
 	* Adicionar Pedido
 	* Adicionar Itens ao Pedido
 	* Remover itens do Pedido
+	* Cancelar Pedido
 	* Visualizar Pedido
 	* Cadastrar Ticket de Solicitação de Suporte
 	* Editar Ticket de Solicitação de Suporte
@@ -30,5 +31,24 @@
 
 ***
 ## 5.3 Dicionário dos Dados
-
-`echo "joj"`
+No Dicionário de Dados abaixo, temos uma descrição resumida dos Atores e de seus Casos de Uso.
+### Atores
+| Atores | Descrição | 
+| ----------- | ----------- |
+| Usuário | Cliente da Print 3D Brasil que poderá, principalmente, escolher um plano mensal de enviar pedidos para impressão |
+| Designer 3D | Designer especialista que analisará os projetos e entrará em contato com o cliente para sugerir correções e melhorias no projeto. Papel importante para garantir não só um serviço entregue, como também um serviço bem feito |
+| Especialista de Suporte ao Cliente | Responsável por atuar em todos os casos de suporte ao cliente |
+### Casos de Uso
+| Caso de Uso | Ator | Descrição |
+| ----------- | ----------- | ----------- |
+| Realizar Cadastro | Usuário | O cliente efetua o cadastramento em nossa plataforma para usufruir dos serviços |
+| Editar Cadastro | Usuário | O Usuário altera informações Cadastrais e de Segurança |
+| Excluir cadastro | Usuário | O Usuário exclui o cadastro pois não deseja mais ter uma conta conosco |
+| Login | Usuário | Efetua Login em nossa Plataforma |
+| Visualizar Plano de Assinatura | Usuário | O usuário poderá visualizar o plano de assinatura ativo em sua conta |
+| Assinar um novo Plano | Usuário | O Usuário poderá assinar um novo Plano |
+| Alterar Plano | Usuário | O Usuário poderá alterar o plano para um mais em conta com as suas necessidades |
+| Cancelar Plano | Usuário | O Usuário poderá cancelar o seu Plano de Assinatura |
+| Adicionar Pedido | Usuário | O Usuário poderá Adicionar um novo Pedido de impressão. Em um único pedido podem ser anexados mais de um projeto|
+| Remover Itens do Pedido | Usuário | O usuário poderá remover um ou mais itens do Pedido |
+| Cancelar Pedido | Usuário | O Usuário podera cancelar o Pedido por completo |
