@@ -27,3 +27,8 @@
 * Designer 3D
 	* Analisar as propriedades do projeto solicitado pelo cliente
 	* Entrar em contato com o Cliente
+
+***
+## 5.3 Dicionário dos Dados
+
+`echo "joj"`
