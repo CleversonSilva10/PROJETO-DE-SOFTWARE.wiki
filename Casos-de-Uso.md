@@ -30,13 +30,13 @@
 ***
 ## 5.3 Dicionário dos Dados
 No Dicionário de Dados abaixo, temos uma descrição resumida dos Atores e de seus Casos de Uso.
-### Atores
+### 5.3.1 Atores
 | Atores | Descrição | 
 | ----------- | ----------- |
 | Usuário | Cliente da Print 3D Brasil que poderá, principalmente, escolher um plano mensal de enviar pedidos para impressão |
 | Designer 3D | Designer especialista que analisará os projetos e entrará em contato com o cliente para sugerir correções e melhorias no projeto. Papel importante para garantir não só um serviço entregue, como também um serviço bem feito |
 | Especialista de Suporte ao Cliente | Responsável por atuar em todos os casos de suporte ao cliente |
-### Casos de Uso
+### 5.3.2 Casos de Uso
 | Caso de Uso | Ator | Descrição |
 | ----------- | ----------- | ----------- |
 | Realizar Cadastro | Usuário | O cliente efetua o cadastramento em nossa plataforma para usufruir dos serviços |
