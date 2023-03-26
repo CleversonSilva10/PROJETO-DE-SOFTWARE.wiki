@@ -2,12 +2,12 @@
 
 ***
 
-## Cleverson Pereira da Silva: Gerenciamento de Tickets
+## 6.1 Cleverson Pereira da Silva: Gerenciamento de Tickets
 
 ![Untitled](https://user-images.githubusercontent.com/94580080/227803886-44d69fb1-8d54-4dc6-847b-a50ca9b5f6f6.png)
 
 
-## Diagrama de caso de uso
+## 6.2 Diagrama de caso de uso
 
 | Identificador | UC01 |
 | --- | --- |
@@ -18,7 +18,7 @@
 | Pré-condição | Usuário relatar um problema |
 | Pós-condição | Especialista de suporte técnico analisar e fornecer resposta. |
 
-## Fluxo Principal
+## 6.3 Fluxo Principal
 | Fluxo principal | Ações do autor |
 | --- | --- |
 | 1 | O usuário clica no botão “Suporte”. |
@@ -28,7 +28,7 @@
 | 5 | O sistema registra as mudanças vinculadas com o usuário e o suporte. |
 | 6 | Caso de uso encerrado. |
 
-## Fluxo Alternativo
+## 6.4 Fluxo Alternativo
 
 <table>
   <tr>
@@ -49,7 +49,7 @@
   </tr>
 </table>
 
-## Gustavo Teixeira dos Santos: Análise e sugestão de melhorias em projeto 
+## 6.1 Gustavo Teixeira dos Santos: Análise e sugestão de melhorias em projeto 
 
 ![image_2023-03-26_180648959](https://user-images.githubusercontent.com/94580080/227804656-3fec401d-8a9d-4d63-9902-745bc26db286.png)
 
@@ -57,7 +57,7 @@
 <body>
 <!--StartFragment-->
 
-## Diagrama de caso de uso
+## 6.2 Diagrama de caso de uso
 Identificador | UC02.
 -- | --
 Caso de uso geral | Análise e sugestão de melhorias em projeto pelo designer especialista
@@ -67,7 +67,7 @@ Sumário | O sistema deve permitir que o designer especialista consiga entrar em
 Pré-condição | Usuário enviar projeto para análise pelo designer
 Pós-condição | Especialista ter analisado o projeto entrando em contato com o usuário fornecendo sugestões de correções e melhorias.
 
-## Fluxo Principal
+## 6.3 Fluxo Principal
 <table>
   <caption></caption>
   <tr>
@@ -97,7 +97,7 @@ Pós-condição | Especialista ter analisado o projeto entrando em contato com o
   </tr>
 </table>
 
-## Fluxo Alternativo
+## 6.4 Fluxo Alternativo
 <table>
   <tr>
     <td>Ações do autor</td>
@@ -118,11 +118,11 @@ Pós-condição | Especialista ter analisado o projeto entrando em contato com o
 </table>
 
 
-## Natália de Fátima Teixeira: Análise e modificação da assinatura.
+## 6.1 Natália de Fátima Teixeira: Análise e modificação da assinatura.
 
 ![image_2023-03-26_182748549](https://user-images.githubusercontent.com/94580080/227805641-5cdbbc5a-7ac7-4668-ab60-787f8a3ad348.png)
 
-## Diagrama de caso de uso
+## 6.2 Diagrama de caso de uso
 <table>
   <caption></caption>
   <tr>
@@ -151,7 +151,7 @@ Pós-condição | Especialista ter analisado o projeto entrando em contato com o
   </tr>
 </table>
 
-## Fluxo principal
+## 6.3 Fluxo principal
 <table>
   <caption></caption>
   <tr>
@@ -184,7 +184,7 @@ Pós-condição | Especialista ter analisado o projeto entrando em contato com o
   </tr>
 </table>
 
-## Fluxo Alternativo
+## 6.4 Fluxo Alternativo
 
 <table>
   <thead>
