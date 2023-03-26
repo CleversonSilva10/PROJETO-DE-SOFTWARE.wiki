@@ -163,10 +163,10 @@ Pós-condição | Especialista ter analisado o projeto entrando em contato com o
   <tr>
     <td>2. O sistema apresentará quatro campos, sendo eles:
       <ul>
-        <li>Visualizar planos de assinatura</li>
-        <li>Assinar plano</li>
-        <li>Alterar plano</li>
-        <li>Cancelar plano de assinatura</li>
+         <p>-	Visualizar planos de assinatura</p>
+         <p>-	Assinar plano</p> 
+         <p>-	Alterar plano</p> 
+         <p>-	Cancelar plano de assinatura</p>
       </ul>
     </td>
   </tr>
