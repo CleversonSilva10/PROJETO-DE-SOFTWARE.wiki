@@ -3,3 +3,4 @@
 1. [Quem somos?](https://github.com/CleversonSilva10/PROJETO-DE-SOFTWARE/wiki/Quem-somos%3F)
 1. [Atividade de negócio](https://github.com/CleversonSilva10/PROJETO-DE-SOFTWARE/wiki/Atividade-de-neg%C3%B3cio)
 1. [Casos de Uso](https://github.com/CleversonSilva10/PROJETO-DE-SOFTWARE/wiki/Casos-de-Uso)
+1. [Especificação de Cenário de Caso de Uso](https://github.com/CleversonSilva10/PROJETO-DE-SOFTWARE/wiki/Especificação-de-Cenário-de-Caso-de-Uso)
