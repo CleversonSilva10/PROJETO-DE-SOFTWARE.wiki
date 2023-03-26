@@ -1,7 +1,3 @@
-## Especificação dos casos de uso
-
-***
-
 ## 6.1 Cleverson Pereira da Silva: Gerenciamento de Tickets
 
 ![Untitled](https://user-images.githubusercontent.com/94580080/227803886-44d69fb1-8d54-4dc6-847b-a50ca9b5f6f6.png)
