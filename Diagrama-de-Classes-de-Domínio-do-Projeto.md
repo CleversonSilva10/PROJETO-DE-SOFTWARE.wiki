@@ -52,7 +52,7 @@ Cliente, pedido, produto, Impressora 3D, material de impressão e pagamento.
 
 * A classe Pagamento se relaciona com a classe Cliente por meio de uma associação simples. Isso indica que um pagamento é vinculado a um cliente específico.
 
-# Identificar os atributos das classes e das classes associativas
+# 7.5 Identificar os atributos das classes e das classes associativas
 
 **Classes:**
 
